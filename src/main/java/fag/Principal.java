@@ -32,7 +32,11 @@ public class Principal {
 	// Exemplo: "Olá João! Você tem 20 anos. Seja bem-vindo(a)!"
 	public static void questao1_Scanner(Scanner scan) {
 		System.out.println("=== QUESTÃO 1 - SCANNER ===");
-
+		System.out.println("Entre com seu nome: ");
+		String nome = scan.nextLine();
+		System.out.println("Entre com sua idade");
+		int idades = scan.nextInt();
+		System.out.println("Olá" + nome + "!Você tem " + idades + ". Seja bem Vindo(a)!");
 	}
 	
 	// ========================================
@@ -44,8 +48,9 @@ public class Principal {
 	public static void questao2_Print() {
 		System.out.println("=== QUESTÃO 2 - PRINT ===");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		for(int i = 0; i < 10; i++) {
+			System.out.println("5 *" + i + " = " + 5 * i);
+		}
 	}
 	
 	// ========================================
@@ -57,8 +62,11 @@ public class Principal {
 	public static void questao3_For() {
 		System.out.println("=== QUESTÃO 3 - FOR ===");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		int soma = 0;
+		for(int i = 0; i < 100; i++) {
+			soma += i;
+		}
+		System.out.println(soma);
 	}
 	
 	// ========================================
@@ -72,8 +80,18 @@ public class Principal {
 		System.out.println("=== QUESTÃO 4 - IF ===");
 		System.out.println("Digite sua nota (0 a 10):");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		System.out.println("Insira uma nota: ");
+		double nota = scan.nextDouble();
+		String mensagem  = "";
+		if(nota >= 7) {
+			mensagem += "Parabens! Você foi APROVA";
+		}
+		else if(nota <= 7 && nota >= 4) {
+			mensagem += "Você esta em RECUPERAÇÃO. Estude mais!";
+		}
+		else {
+			mensagem += "Infelizmente você foi REPROVADO. Tente novamente!";
+		}
 	}
 	
 	// ========================================
@@ -85,8 +103,13 @@ public class Principal {
 		System.out.println("=== QUESTÃO 5 - WHILE ===");
 		System.out.println("Digite números inteiros (digite 0 para parar):");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		int resposta = -1;
+		int soma = 0;
+		while(resposta != 0) {
+			resposta = scan.nextInt();
+			soma += resposta;
+		}
+		System.out.println(soma);
 	}
 	
 	// ========================================
@@ -98,8 +121,7 @@ public class Principal {
 	public static void questao6_Metodos() {
 		System.out.println("=== QUESTÃO 6 - MÉTODOS ===");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		System.out.println(encontrarMaior(10, 5));
 	}
 	
 	// ========================================
@@ -111,8 +133,15 @@ public class Principal {
 		System.out.println("=== QUESTÃO 7 - SCANNER + IF ===");
 		System.out.println("Digite um número inteiro:");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		int numeros = scan.nextInt();
+		String mensagem = "";
+		if(numeros % 2 == 0) {
+			mensagem = "O numero é PAR";
+		}
+		else {
+			mensagem = "O numero é IMPAR";
+		}
+		System.out.println(mensagem);
 	}
 	
 	// ========================================
@@ -123,7 +152,11 @@ public class Principal {
 	public static void questao8_ForPrint() {
 		System.out.println("=== QUESTÃO 8 - FOR + PRINT ===");
 		// SEU CÓDIGO AQUI
-		
+		for(int i = 1; i < 20; i++) {
+			if(i % 2 == 0) {
+				System.out.println(i);
+			}
+		}
 		System.out.println();
 	}
 	
@@ -136,8 +169,15 @@ public class Principal {
 		System.out.println("=== QUESTÃO 9 - WHILE + SCANNER ===");
 		System.out.println("Digite números (digite um número negativo para parar):");
 		// SEU CÓDIGO AQUI
+		int contador = 0, numeros = 0;
 		
-		System.out.println();
+		while(numeros >= 0) {
+			numeros = scan.nextInt();
+			if(numeros >= 0) {
+				contador++;
+			}
+		}
+		System.out.println("Foram digitados " + contador +" numeros positivos.");
 	}
 	
 	// ========================================
