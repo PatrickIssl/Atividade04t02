@@ -32,7 +32,14 @@ public class Principal {
 	// Exemplo: "Olá João! Você tem 20 anos. Seja bem-vindo(a)!"
 	public static void questao1_Scanner(Scanner scan) {
 		System.out.println("=== QUESTÃO 1 - SCANNER ===");
-
+		
+		System.out.println("Insira seu nome: ");
+		String nome = scan.nextLine();
+		System.out.println("Insira sua idade: ");
+		int idade = scan.nextInt();
+		System.out.println("Olá "+nome+"! Você tem "+idade+" anos. Seja bem-vindo(a)!");
+		
+		System.out.println();
 	}
 	
 	// ========================================
@@ -43,7 +50,11 @@ public class Principal {
 	// Exemplo: "5 x 1 = 5", "5 x 2 = 10", etc.
 	public static void questao2_Print() {
 		System.out.println("=== QUESTÃO 2 - PRINT ===");
-		// SEU CÓDIGO AQUI
+		for(int numero=1;numero<=10;numero++)
+		{
+			double result=numero*5;
+			System.out.println("5 x "+numero+" = "+result);
+		}
 		
 		System.out.println();
 	}
@@ -56,7 +67,12 @@ public class Principal {
 	// Resultado esperado: 5050
 	public static void questao3_For() {
 		System.out.println("=== QUESTÃO 3 - FOR ===");
-		// SEU CÓDIGO AQUI
+		int soma=0;
+		for(int num=1;num<=100;num++)
+		{
+			soma = soma+num;
+		}
+		System.out.println(soma);
 		
 		System.out.println();
 	}
