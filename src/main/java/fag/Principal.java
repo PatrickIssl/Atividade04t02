@@ -87,7 +87,16 @@ public class Principal {
 	public static void questao4_If(Scanner scan) {
 		System.out.println("=== QUESTÃO 4 - IF ===");
 		System.out.println("Digite sua nota (0 a 10):");
-		// SEU CÓDIGO AQUI
+		double nota = scan.nextDouble();
+		if(nota>=7)
+		{
+			System.out.println("Parabéns! Você foi APROVADO!");
+		}else if(nota>=4&&nota<7)
+		{
+			System.out.println("Você está em RECUPERAÇÃO. Estude mais!");
+		}else {
+			System.out.println("Infelizmente você foi REPROVADO. Tente novamente!");
+		}
 		
 		System.out.println();
 	}
@@ -99,8 +108,16 @@ public class Principal {
 	// e então exiba a soma de todos os números digitados
 	public static void questao5_While(Scanner scan) {
 		System.out.println("=== QUESTÃO 5 - WHILE ===");
+		int soma=0;
 		System.out.println("Digite números inteiros (digite 0 para parar):");
-		// SEU CÓDIGO AQUI
+		int num = scan.nextInt();
+		while(num!=0)
+		{
+			soma=soma+num;
+			System.out.println("Digite números inteiros (digite 0 para parar):");
+			num = scan.nextInt();
+		}
+		System.out.println(soma);
 		
 		System.out.println();
 	}
@@ -113,7 +130,9 @@ public class Principal {
 	// Dica: Use o método encontrarMaior() que está declarado abaixo
 	public static void questao6_Metodos() {
 		System.out.println("=== QUESTÃO 6 - MÉTODOS ===");
-		// SEU CÓDIGO AQUI
+		int a=1,b=2;
+		int maior=encontrarMaior(a, b);
+		System.out.println(maior);
 		
 		System.out.println();
 	}
@@ -126,7 +145,13 @@ public class Principal {
 	public static void questao7_ScannerIf(Scanner scan) {
 		System.out.println("=== QUESTÃO 7 - SCANNER + IF ===");
 		System.out.println("Digite um número inteiro:");
-		// SEU CÓDIGO AQUI
+		int numero = scan.nextInt();
+		if(numero%2==0)
+		{
+			System.out.println("PAR");
+		}else {
+			System.out.println("IMPAR");
+		}
 		
 		System.out.println();
 	}
@@ -138,7 +163,13 @@ public class Principal {
 	// Exiba um número por linha
 	public static void questao8_ForPrint() {
 		System.out.println("=== QUESTÃO 8 - FOR + PRINT ===");
-		// SEU CÓDIGO AQUI
+		for(int num=2;num<=20;num++)
+		{
+			if(num%2==0)
+			{
+				System.out.println(num);
+			}
+		}
 		
 		System.out.println();
 	}
@@ -150,8 +181,16 @@ public class Principal {
 	// e conte quantos números positivos foram digitados
 	public static void questao9_WhileScanner(Scanner scan) {
 		System.out.println("=== QUESTÃO 9 - WHILE + SCANNER ===");
+		int contador=0;
 		System.out.println("Digite números (digite um número negativo para parar):");
-		// SEU CÓDIGO AQUI
+		int num = scan.nextInt();
+		while(num>=0)
+		{
+			contador++;
+			System.out.println("Digite números (digite um número negativo para parar):");
+			num = scan.nextInt();
+		}
+		System.out.println(contador);
 		
 		System.out.println();
 	}
@@ -165,7 +204,9 @@ public class Principal {
 	// Fatorial de 5 = 5! = 5 x 4 x 3 x 2 x 1 = 120
 	public static void questao10_MetodosFor() {
 		System.out.println("=== QUESTÃO 10 - MÉTODOS + FOR ===");
-		// SEU CÓDIGO AQUI
+		int n=7;
+		long fat = calcularFatorial(n);
+		System.out.println(fat);
 		
 		System.out.println();
 	}
@@ -175,8 +216,12 @@ public class Principal {
 	// ========================================
 	// TODO: Implemente este método para retornar o maior entre dois números
 	public static int encontrarMaior(int a, int b) {
-		// SEU CÓDIGO AQUI
-		return 0; // Remova esta linha e implemente a lógica
+		if(a>=b)
+		{
+			return a;
+		}else {
+			return b;
+		}
 	}
 	
 	// ========================================
@@ -185,7 +230,11 @@ public class Principal {
 	// TODO: Implemente este método para calcular o fatorial de um número
 	// Use um laço for para fazer o cálculo
 	public static long calcularFatorial(int n) {
-		// SEU CÓDIGO AQUI
-		return 0; // Remova esta linha e implemente a lógica
+		int fat=1;
+		for(n=n;n>=1;n--)
+		{
+			fat=fat*n;
+		}
+		return fat;
 	}
 }
