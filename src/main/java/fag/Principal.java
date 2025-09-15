@@ -31,13 +31,14 @@ public class Principal {
 	// e exiba uma mensagem de boas-vindas personalizada
 	// Exemplo: "Olá João! Você tem 20 anos. Seja bem-vindo(a)!"
 	public static void questao1_Scanner(Scanner scan) {
-		System.out.println("=== QUESTÃO 1 - SCANNER ===");
-		System.out.println("Entre com seu nome: ");
-		String nome = scan.nextLine();
-		System.out.println("Entre com sua idade");
-		int idades = scan.nextInt();
-		System.out.println("Olá" + nome + "!Você tem " + idades + ". Seja bem Vindo(a)!");
-	}
+        System.out.println("=== QUESTÃO 1 - SCANNER ===");
+        System.out.print("Entre com seu nome: ");
+        String nome = scan.nextLine();
+        System.out.print("Entre com sua idade: ");
+        int idade = scan.nextInt();
+        System.out.println("Olá " + nome + "! Você tem " + idade + " anos. Seja bem-vindo(a)!");
+        System.out.println();
+    }
 	
 	// ========================================
 	// QUESTÃO 2 - PRINT (Saída de Dados)
@@ -46,12 +47,12 @@ public class Principal {
 	// Formate a saída de forma organizada
 	// Exemplo: "5 x 1 = 5", "5 x 2 = 10", etc.
 	public static void questao2_Print() {
-		System.out.println("=== QUESTÃO 2 - PRINT ===");
-		// SEU CÓDIGO AQUI
-		for(int i = 0; i < 10; i++) {
-			System.out.println("5 *" + i + " = " + 5 * i);
-		}
-	}
+        System.out.println("=== QUESTÃO 2 - PRINT ===");
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("5 x " + i + " = " + (5 * i));
+        }
+        System.out.println();
+    }
 	
 	// ========================================
 	// QUESTÃO 3 - FOR (Laço de Repetição)
@@ -60,14 +61,14 @@ public class Principal {
 	// Use um laço for para fazer o cálculo
 	// Resultado esperado: 5050
 	public static void questao3_For() {
-		System.out.println("=== QUESTÃO 3 - FOR ===");
-		// SEU CÓDIGO AQUI
-		int soma = 0;
-		for(int i = 0; i < 100; i++) {
-			soma += i;
-		}
-		System.out.println(soma);
-	}
+        System.out.println("=== QUESTÃO 3 - FOR ===");
+        int soma = 0;
+        for (int i = 1; i <= 100; i++) {
+            soma += i;
+        }
+        System.out.println("A soma de 1 até 100 é: " + soma);
+        System.out.println();
+    }
 	
 	// ========================================
 	// QUESTÃO 4 - IF (Estrutura Condicional)
@@ -77,22 +78,18 @@ public class Principal {
 	// - Recuperação (4 <= nota < 7): "Você está em RECUPERAÇÃO. Estude mais!"
 	// - Reprovado (nota < 4): "Infelizmente você foi REPROVADO. Tente novamente!"
 	public static void questao4_If(Scanner scan) {
-		System.out.println("=== QUESTÃO 4 - IF ===");
-		System.out.println("Digite sua nota (0 a 10):");
-		// SEU CÓDIGO AQUI
-		System.out.println("Insira uma nota: ");
-		double nota = scan.nextDouble();
-		String mensagem  = "";
-		if(nota >= 7) {
-			mensagem += "Parabens! Você foi APROVA";
-		}
-		else if(nota <= 7 && nota >= 4) {
-			mensagem += "Você esta em RECUPERAÇÃO. Estude mais!";
-		}
-		else {
-			mensagem += "Infelizmente você foi REPROVADO. Tente novamente!";
-		}
-	}
+        System.out.println("=== QUESTÃO 4 - IF ===");
+        System.out.print("Digite sua nota (0 a 10): ");
+        double nota = scan.nextDouble();
+        if (nota >= 7) {
+            System.out.println("Parabéns! Você foi APROVADO!");
+        } else if (nota >= 4) {
+            System.out.println("Você está em RECUPERAÇÃO. Estude mais!");
+        } else {
+            System.out.println("Infelizmente você foi REPROVADO. Tente novamente!");
+        }
+        System.out.println();
+    }
 	
 	// ========================================
 	// QUESTÃO 5 - WHILE (Laço de Repetição)
@@ -150,15 +147,12 @@ public class Principal {
 	// TODO: Crie um programa que exiba todos os números pares de 2 até 20
 	// Exiba um número por linha
 	public static void questao8_ForPrint() {
-		System.out.println("=== QUESTÃO 8 - FOR + PRINT ===");
-		// SEU CÓDIGO AQUI
-		for(int i = 1; i < 20; i++) {
-			if(i % 2 == 0) {
-				System.out.println(i);
-			}
-		}
-		System.out.println();
-	}
+        System.out.println("=== QUESTÃO 8 - FOR + PRINT ===");
+        for (int i = 2; i <= 20; i += 2) {
+            System.out.println(i);
+        }
+        System.out.println();
+    }
 	
 	// ========================================
 	// QUESTÃO 9 - WHILE + SCANNER
@@ -188,10 +182,15 @@ public class Principal {
 	// Dica: Use o método calcularFatorial() que está declarado abaixo
 	// Fatorial de 5 = 5! = 5 x 4 x 3 x 2 x 1 = 120
 	public static void questao10_MetodosFor() {
-		System.out.println("=== QUESTÃO 10 - MÉTODOS + FOR ===");
-		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+	    System.out.println("=== QUESTÃO 10 - MÉTODOS + FOR ===");
+
+	    int num1 = 5;
+	    int num2 = 7;
+
+	    System.out.println("Fatorial de " + num1 + " = " + calcularFatorial(num1));
+	    System.out.println("Fatorial de " + num2 + " = " + calcularFatorial(num2));
+
+	    System.out.println();
 	}
 	
 	// ========================================
@@ -200,7 +199,13 @@ public class Principal {
 	// TODO: Implemente este método para retornar o maior entre dois números
 	public static int encontrarMaior(int a, int b) {
 		// SEU CÓDIGO AQUI
-		return 0; // Remova esta linha e implemente a lógica
+		if(a > b) {
+			return a;
+		}
+		else {
+			return b;
+		}
+		
 	}
 	
 	// ========================================
@@ -209,7 +214,10 @@ public class Principal {
 	// TODO: Implemente este método para calcular o fatorial de um número
 	// Use um laço for para fazer o cálculo
 	public static long calcularFatorial(int n) {
-		// SEU CÓDIGO AQUI
-		return 0; // Remova esta linha e implemente a lógica
+	    long fatorial = 1;
+	    for (int i = 1; i <= n; i++) {
+	        fatorial *= i;
+	    }
+	    return fatorial;
 	}
 }
