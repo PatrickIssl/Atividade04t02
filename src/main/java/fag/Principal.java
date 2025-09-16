@@ -131,11 +131,24 @@ public class Principal {
 		public static int questao6_Metodos() { 
 		System.out.println("=== QUESTÃO 6 - MÉTODOS ===");
 		// SEU CÓDIGO AQUI
-		return 0;
-	
-			        
-			       
+		  int num1 = 10;
+		  int num2 = 25;
+		  int maior = encontrarMaior1(num1, num2);
+		  
+		  System.out.println("Entre " + num1 + " e " + num2 + ", o maior é: " + maior);
+		  
+		  return maior;
 		}
+		public static int encontrarMaior1(int a, int b) {
+		    
+		    if (a > b) {
+		        return a;
+		    } else {
+		        return b;
+		    }
+		}
+		
+		
 	
 	// ========================================
 	// QUESTÃO 7 - SCANNER + IF
@@ -146,7 +159,13 @@ public class Principal {
 		System.out.println("=== QUESTÃO 7 - SCANNER + IF ===");
 		System.out.println("Digite um número inteiro:");
 		// SEU CÓDIGO AQUI
-		
+		 int numero = scan.nextInt();
+		 if(numero % 2 ==0) {
+			 System.out.println("O numero "+numero+" é Par!");
+		 }else {
+			 System.out.println("O numero "+numero+" é impar!");
+		 }
+			 
 		System.out.println();
 	}
 	
