@@ -2,6 +2,8 @@ package main.java.fag;
 
 import java.util.Scanner;
 
+import jdk.internal.org.jline.terminal.TerminalBuilder.SystemOutput;
+
 public class Principal {
 
 	public static void main(String[] args) {
@@ -32,8 +34,15 @@ public class Principal {
 	// Exemplo: "Olá João! Você tem 20 anos. Seja bem-vindo(a)!"
 	public static void questao1_Scanner(Scanner scan) {
 		System.out.println("=== QUESTÃO 1 - SCANNER ===");
-
+		
+		System.out.println("Ola digite seu nome");
+		String nome = scan.nextLine();
+		System.out.println("Ola digite sua idade");
+		int idade = scan.nextInt();
+		
+		System.out.println("Olá "+nome+"! Você tem "+idade+" anos. Seja bem-vindo(a)!");
 	}
+	
 	
 	// ========================================
 	// QUESTÃO 2 - PRINT (Saída de Dados)
@@ -44,7 +53,9 @@ public class Principal {
 	public static void questao2_Print() {
 		System.out.println("=== QUESTÃO 2 - PRINT ===");
 		// SEU CÓDIGO AQUI
-		
+		for (int i = 1; i <= 10; i++) {
+			System.out.println("5 x "+i+" = "+i*5);
+		}
 		System.out.println();
 	}
 	
@@ -57,8 +68,12 @@ public class Principal {
 	public static void questao3_For() {
 		System.out.println("=== QUESTÃO 3 - FOR ===");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
+		 int soma =0;
+		for (int i = 0; i <= 100; i++) {
+		  soma += i;	
+			
+		}
+		System.out.println("A soma é de :"+soma);
 	}
 	
 	// ========================================
@@ -72,6 +87,14 @@ public class Principal {
 		System.out.println("=== QUESTÃO 4 - IF ===");
 		System.out.println("Digite sua nota (0 a 10):");
 		// SEU CÓDIGO AQUI
+		double nota = scan.nextDouble();
+		
+		if(nota >= 7) {
+			System.out.println("Parabéns! Você foi APROVADO!");
+		}else if (nota >= 4) {
+			System.out.println("Você está em RECUPERAÇÃO. Estude mais!");
+		}else
+			System.out.println("Infelizmente você foi REPROVADO. Tente novamente!");
 		
 		System.out.println();
 	}
