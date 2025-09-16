@@ -26,6 +26,8 @@ public class Principal {
 		scan.close();
 	}
 	
+
+
 	// ========================================
 	// QUESTÃO 1 - SCANNER (Entrada de Dados)
 	// ========================================
@@ -106,9 +108,17 @@ public class Principal {
 	// e então exiba a soma de todos os números digitados
 	public static void questao5_While(Scanner scan) {
 		System.out.println("=== QUESTÃO 5 - WHILE ===");
+		
 		System.out.println("Digite números inteiros (digite 0 para parar):");
 		// SEU CÓDIGO AQUI
-		
+		int numero = 0;
+		int soma = 0;
+		while (numero != 0) {
+			soma += numero;
+			numero = scan.nextInt();
+			
+			
+		}
 		System.out.println();
 	}
 	
@@ -118,12 +128,14 @@ public class Principal {
 	// TODO: Crie um método que receba dois números e retorne o maior entre eles
 	// Teste o método com diferentes valores
 	// Dica: Use o método encontrarMaior() que está declarado abaixo
-	public static void questao6_Metodos() {
+		public static int questao6_Metodos() { 
 		System.out.println("=== QUESTÃO 6 - MÉTODOS ===");
 		// SEU CÓDIGO AQUI
-		
-		System.out.println();
-	}
+		return 0;
+	
+			        
+			       
+		}
 	
 	// ========================================
 	// QUESTÃO 7 - SCANNER + IF
